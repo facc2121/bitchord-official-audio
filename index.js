@@ -82,7 +82,7 @@ const songs = shelf?.contents || [];
 
 app.get('/stream/:id', async (req, res) => {
   try {
-    const info = await yt.music.getInfo(req.params.id);
+    const info = await yt.getInfo(req.params.id);
 
     if (info.basic_info?.is_live || info.basic_info?.is_live_content) {
       return res.status(404).json({ error: 'Contenido en directo no admitido' });
