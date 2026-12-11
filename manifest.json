@@ -1,0 +1,6 @@
+{
+  "id": "dev.officialaudio.bitchord",
+  "name": "Official Audio Filter",
+  "version": "1.0.0",
+  "resources": ["search", "stream"]
+}
